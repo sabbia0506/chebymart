@@ -1,0 +1,9 @@
+{
+  "name": "chebymart",
+  "version": "1.0.0",
+  "description": "ChebyMart - target pentest Blind SQLi + Insecure JWT, mode satu link (backend menyajikan frontend)",
+  "scripts": {
+    "build": "cd frontend && npm install && npm run build && cd ../backend && npm install",
+    "start": "cd backend && npm start"
+  }
+}
